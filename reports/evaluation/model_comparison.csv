@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,ROC_AUC,Train_sec
+Logistic Regression (Baseline),0.5679,0.0928,0.8159,0.1666,0.7171,5.83
+HistGradientBoosting,0.8649,0.109,0.2165,0.145,0.6815,2.32
+Random Forest,0.7602,0.0535,0.2116,0.0854,0.5021,7.26
