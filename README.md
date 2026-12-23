@@ -175,3 +175,5 @@ docker run -p 8501:8501 olist-sla-app
 - Engineer Haversine distance (km) between seller and customer zip codes using `olist_geolocation_dataset.csv`.
 - Add historical seller late rate computed strictly on past orders before each split.
 - Automate a feedback loop joining `gold_sla_predictions_log` with actual delivery outcomes to measure real-world false-alarm rates and trigger model retraining.
+
+**Live Demo:** https://e-commerce-delivery-delay-sla-intelligence.streamlit.app/
